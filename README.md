@@ -132,7 +132,7 @@ Follow **Step 1** from **Option 1** to deploy your backend to an EC2 instance (`
     # Install a simple static server
     sudo npm install -g serve
     # Serve the build folder on port 80
-    sudo serve -s build -l 80
+    sudo serve -s dist -l 80
     ```
 6.  **Access your app** using the `frontend-server`'s public IP address.
 
